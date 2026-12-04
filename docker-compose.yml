@@ -5,7 +5,7 @@ services:
     build: .
     container_name: mqtt-fastapi-web-service
     ports:
-      - "8000:8000"
+      - "8001:8001"
     volumes:
       - ./data:/app/data
       - ./logs:/app/logs

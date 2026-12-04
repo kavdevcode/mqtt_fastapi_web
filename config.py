@@ -16,7 +16,7 @@ class Settings(BaseSettings):
 
     # FastAPI Settings
     api_host: str = "0.0.0.0"
-    api_port: int = 8000
+    api_port: int = 8001
 
     class Config:
         env_file = ".env"

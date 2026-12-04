@@ -6,8 +6,85 @@ from database import get_db
 from schemas.schemas import *
 from services import sensor_service
 from services import device_service
+from services import tag_service
 
 router = APIRouter(prefix="/api/v1", tags=["sensors"])
+
+# ---------------- Теги (справочник) ----------------
+
+
+@router.post("/tags", response_model=TagResponse, status_code=201)
+async def create_tag_endpoint(
+    tag_data: TagCreate,
+    db: AsyncSession = Depends(get_db)
+):
+    """Создать описание тега"""
+    try:
+        return await tag_service.tag_create(db, tag_data)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
+@router.get("/tags", response_model=List[TagResponse])
+async def get_tags_endpoint(
+    tag_active: bool = Query(False, description="Только активные теги"),
+    device_id: Optional[int] = Query(None, description="Фильтр по устройству"),
+    db: AsyncSession = Depends(get_db)
+):
+    """Получить список тегов"""
+    return await tag_service.get_tags(db, tag_active, device_id)
+
+
+@router.get("/tags/{tag_id}", response_model=TagResponse)
+async def get_tag_endpoint(
+    tag_id: int,
+    db: AsyncSession = Depends(get_db)
+):
+    """Получить тег по ID"""
+    tag = await tag_service.get_tag_by_id(db, tag_id)
+    if not tag:
+        raise HTTPException(status_code=404, detail="Тег не найден")
+    return tag
+
+
+@router.put("/tags/{tag_id}", response_model=TagResponse)
+async def update_tag_endpoint(
+    tag_id: int,
+    tag_data: TagUpdate,
+    db: AsyncSession = Depends(get_db)
+):
+    """Обновить описание тега"""
+    try:
+        tag = await tag_service.tag_update(db, tag_id, tag_data)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    if not tag:
+        raise HTTPException(status_code=404, detail="Тег не найден")
+    return tag
+
+
+@router.delete("/tags/{tag_id}", status_code=204)
+async def delete_tag_endpoint(
+    tag_id: int,
+    db: AsyncSession = Depends(get_db)
+):
+    """Удалить тег"""
+    deleted = await tag_service.delete_tag(db, tag_id)
+    if not deleted:
+        raise HTTPException(status_code=404, detail="Тег не найден")
+
+# ---------------- Теги устройства ----------------
+
+
+@router.get("/devices/{device_id}/tags", response_model=List[TagResponse])
+async def get_device_tags_endpoint(
+    device_id: int,
+    db: AsyncSession = Depends(get_db)
+):
+    """Получить список тегов устройства"""
+    return await tag_service.get_device_tags(db, device_id)
+
+# ---------------- Устройства ----------------
 
 
 @router.post("/devices", response_model=DeviceResponse, status_code=201)

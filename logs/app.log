@@ -7,3 +7,70 @@
 2026-06-03 12:32:55,977 - loglib - INFO - WebSocket background processor started
 2026-06-03 12:32:55,978 - loglib - INFO - WebSocket background processor started
 2026-06-03 12:32:56,242 - loglib - INFO - MQTT client started
+2026-06-05 06:19:53,860 - loglib - INFO - Shutting down...
+2026-06-05 06:19:54,692 - loglib - INFO - WebSocket queue processor cancelled
+2026-06-05 06:19:54,728 - loglib - INFO - WebSocket background processor stopped
+2026-06-05 06:19:54,741 - loglib - INFO - WebSocket background processor stopped
+2026-07-13 06:20:13,463 - loglib - DEBUG - Отладка
+2026-07-13 06:20:13,479 - loglib - INFO - Информация
+2026-07-13 06:20:13,480 - loglib - WARNING - Предупреждение
+2026-07-13 06:20:13,482 - loglib - ERROR - Ошибка
+2026-07-13 06:20:14,650 - loglib - INFO - Starting up...
+2026-07-13 06:20:14,665 - loglib - INFO - Database initialized
+2026-07-13 06:20:14,667 - loglib - INFO - WebSocket background processor started
+2026-07-13 06:20:14,668 - loglib - INFO - WebSocket background processor started
+2026-07-13 06:20:14,912 - loglib - INFO - MQTT client started
+2026-07-13 07:33:24,297 - loglib - INFO - WebSocket connected. Total connections: 1
+2026-07-13 07:34:14,368 - loglib - INFO - WebSocket disconnected. Total connections: 0
+2026-07-13 07:34:14,373 - loglib - INFO - WebSocket client disconnected
+2026-07-21 07:01:28,155 - loglib - DEBUG - Отладка
+2026-07-21 07:01:28,229 - loglib - INFO - Информация
+2026-07-21 07:01:28,232 - loglib - WARNING - Предупреждение
+2026-07-21 07:01:28,238 - loglib - ERROR - Ошибка
+2026-07-21 07:01:29,635 - loglib - INFO - Starting up...
+2026-07-21 07:01:29,649 - loglib - INFO - Database initialized
+2026-07-21 07:01:29,651 - loglib - INFO - WebSocket background processor started
+2026-07-21 07:01:29,651 - loglib - INFO - WebSocket background processor started
+2026-07-21 07:01:29,969 - loglib - INFO - MQTT client started
+2026-07-21 07:23:23,651 - loglib - INFO - Shutting down...
+2026-07-21 07:23:23,661 - loglib - INFO - WebSocket queue processor cancelled
+2026-07-21 07:23:23,663 - loglib - INFO - WebSocket background processor stopped
+2026-07-21 07:23:23,664 - loglib - INFO - WebSocket background processor stopped
+2026-07-21 07:32:12,568 - loglib - DEBUG - Отладка
+2026-07-21 07:32:12,593 - loglib - INFO - Информация
+2026-07-21 07:32:12,597 - loglib - WARNING - Предупреждение
+2026-07-21 07:32:12,599 - loglib - ERROR - Ошибка
+2026-07-21 07:32:13,033 - loglib - INFO - Starting up...
+2026-07-21 07:32:13,108 - loglib - INFO - Database initialized
+2026-07-21 07:32:13,109 - loglib - INFO - WebSocket background processor started
+2026-07-21 07:32:13,111 - loglib - INFO - WebSocket background processor started
+2026-07-21 07:32:13,268 - loglib - INFO - MQTT client started
+2026-07-21 12:02:43,141 - loglib - INFO - Shutting down...
+2026-07-21 12:02:43,224 - loglib - INFO - WebSocket queue processor cancelled
+2026-07-21 12:02:43,225 - loglib - INFO - WebSocket background processor stopped
+2026-07-21 12:02:43,227 - loglib - INFO - WebSocket background processor stopped
+2026-07-22 06:17:03,558 - loglib - DEBUG - Отладка
+2026-07-22 06:17:03,573 - loglib - INFO - Информация
+2026-07-22 06:17:03,585 - loglib - WARNING - Предупреждение
+2026-07-22 06:17:03,590 - loglib - ERROR - Ошибка
+2026-07-22 06:17:04,419 - loglib - INFO - Starting up...
+2026-07-22 06:17:04,432 - loglib - INFO - Database initialized
+2026-07-22 06:17:04,434 - loglib - INFO - WebSocket background processor started
+2026-07-22 06:17:04,435 - loglib - INFO - WebSocket background processor started
+2026-07-22 06:17:04,651 - loglib - INFO - MQTT client started
+2026-07-23 07:46:10,674 - loglib - INFO - Shutting down...
+2026-07-23 07:46:10,786 - loglib - INFO - WebSocket queue processor cancelled
+2026-07-23 07:46:10,787 - loglib - INFO - WebSocket background processor stopped
+2026-07-23 07:46:10,789 - loglib - INFO - WebSocket background processor stopped
+2026-11-23 11:41:19,885 - loglib - DEBUG - Отладка
+2026-11-23 11:41:19,901 - loglib - INFO - Информация
+2026-11-23 11:41:19,901 - loglib - WARNING - Предупреждение
+2026-11-23 11:41:19,902 - loglib - ERROR - Ошибка
+2026-11-23 11:41:24,039 - loglib - INFO - Starting up...
+2026-11-23 11:41:24,599 - loglib - INFO - Database initialized
+2026-11-23 11:41:24,600 - loglib - INFO - WebSocket background processor started
+2026-11-23 11:41:24,602 - loglib - INFO - WebSocket background processor started
+2026-11-23 11:41:24,820 - loglib - INFO - MQTT client started
+2026-11-23 11:46:03,215 - loglib - INFO - WebSocket connected. Total connections: 1
+2026-11-23 11:48:23,007 - loglib - INFO - WebSocket disconnected. Total connections: 0
+2026-11-23 11:48:23,009 - loglib - INFO - WebSocket client disconnected

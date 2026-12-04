@@ -26,14 +26,51 @@ class DeviceUpdate(BaseModel):
     description: Optional[str] = None
     is_active: Optional[bool] = None
 
+class TagBase(BaseModel):
+    device_id: int = Field(..., description="ID устройства, к которому относится тег")
+    name: str = Field(..., min_length=1, max_length=100,
+                      description="Имя тега (как приходит в MQTT-сообщении)")
+    description: Optional[str] = Field(None, description="Описание тега")
+    unit: Optional[str] = Field(None, max_length=50,
+                                description="Единица измерения (°C, %, гПа и т.п.)")
+    is_active: bool = Field(True, description="Активен ли тег")
+
+    @field_validator('name')
+    @classmethod
+    def validate_name(cls, v):
+        if not v.strip():
+            raise ValueError('Имя тега не может быть пустым')
+        return v.strip()
+
+
+class TagCreate(TagBase):
+    pass
+
+
+class TagUpdate(BaseModel):
+    name: Optional[str] = Field(None, min_length=1, max_length=100)
+    description: Optional[str] = None
+    unit: Optional[str] = Field(None, max_length=50)
+    is_active: Optional[bool] = None
+
+
+class TagResponse(TagBase):
+    id: int
+    created_at: datetime
+    updated_at: Optional[datetime] = None
+
+    class Config:
+        from_attributes = True
+
+
 class DeviceResponse(DeviceBase):
     id: int
     created_at: datetime
     updated_at: Optional[datetime] = None
     
     class Config:
-        form_attributes = True
-        
+        from_attributes = True
+
 
 
 class DataItem(BaseModel):
